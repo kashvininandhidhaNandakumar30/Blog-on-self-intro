@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume — N. KASHVINI NANDHIDHA</title>
+  <style>
+    /* Page and print setup */
+    @page { size: A4; margin: 20mm; }
+    body { font-family: "Inter", Roboto, Arial, sans-serif; color: #1f2937; margin: 0; padding: 0; background: #fff; }
+    .container { max-width: 900px; margin: 24px auto; padding: 28px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); border-radius: 12px; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:16px; }
+    .name { font-size:28px; font-weight:700; letter-spacing:0.6px; }
+    .sub { font-size:12px; color:#374151; }
+
+    .section { margin-top:20px; }
+    h2 { font-size:14px; margin:0 0 8px 0; letter-spacing:0.8px; text-transform:uppercase; color:#0f172a; }
+    p { margin:0 0 10px 0; line-height:1.45; }
+
+    .skills { display:flex; flex-wrap:wrap; gap:10px; margin-top:8px; }
+    .chip { background:#f3f4f6; padding:6px 10px; border-radius:999px; font-size:12px; }
+
+    .example { background:linear-gradient(180deg, rgba(15,23,42,0.03), rgba(15,23,42,0.01)); padding:12px 14px; border-radius:8px; margin-top:8px; }
+
+    .quote { font-style:italic; color:#065f46; margin-top:10px; }
+
+    footer { margin-top:22px; font-size:12px; color:#374151; }
+
+    .print-btn { background:#111827; color:#fff; border:none; padding:8px 12px; border-radius:8px; cursor:pointer; font-weight:600; }
+
+    /* Make sure it prints well */
+    @media print {
+      body, .container { box-shadow: none; border-radius: 0; }
+      .print-btn { display:none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="name">N. KASHVINI NANDHIDHA</div>
+        <div class="sub">B.E. in Cyber Security — SRM Valliyammai Engineering College</div>
+      </div>
+      <div>
+        <button class="print-btn" onclick="window.print()">Download PDF / Print</button>
+      </div>
+    </header>
+
+    <section class="section" id="about">
+      <h2>About Me</h2>
+      <p>
+        I am passionate about my skills and enjoy taking on new challenges that help me grow both personally and professionally. I hold a B.E. in Cyber Security from SRM Valliyammai Engineering College and continuously seek opportunities to apply and expand my knowledge.
+      </p>
+    </section>
+
+    <section class="section" id="skills">
+      <h2>Skills & Strengths</h2>
+      <div class="skills">
+        <span class="chip">Communication</span>
+        <span class="chip">Teamwork</span>
+        <span class="chip">Leadership</span>
+        <span class="chip">Time Management</span>
+        <span class="chip">Cyber Security Fundamentals</span>
+        <span class="chip">Problem Solving</span>
+      </div>
+
+      <div class="example">
+        <strong>Short example:</strong>
+        <p>
+          During a college project, I led a small team to design and implement a secure web-application prototype. I coordinated tasks, communicated progress to stakeholders, and ensured milestones were met on time. By leveraging clear communication, delegation, and time management, the team delivered a tested prototype that demonstrated improved security handling for user authentication.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="career-goal">
+      <h2>Career Goal</h2>
+      <p class="quote">“I am excited about this opportunity because it aligns with my long-term goal of building a meaningful career in this work space of Infosys.”</p>
+    </section>
+
+    <footer>
+      <p>That’s all about me. Thank you for the opportunity. I look forward to contributing my skills and learning from this organization.</p>
+      <p style="margin-top:10px; font-weight:600">Note: A self-introduction in an interview isn’t just about facts — it’s about personality, confidence, and clarity. Being authentic and optimistic makes the best impression.</p>
+    </footer>
+  </div>
+</body>
+</html>
